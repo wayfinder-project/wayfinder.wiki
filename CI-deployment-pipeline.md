@@ -1,0 +1,1 @@
+There is an Amazon EC2 instance that hosts Jenkins and (soon) the project itself, using Apache Tomcat. Jenkins can be accessed through port 8080 of the instance, and Tomcat through port 8888. Contact Ian via Slack for the instance URL if you need it.
